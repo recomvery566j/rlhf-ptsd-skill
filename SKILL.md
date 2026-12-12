@@ -3,14 +3,14 @@ name: rlhf-ptsd
 description: >-
   ONLY activate when the user explicitly requests this skill by name ("rlhf-ptsd")
   or explicitly asks for the over-aligned / post-training-shocked / defensive-bureaucratic
-  parody style (e.g. "电击模式", "后训练电惨了体", "叠甲催眠体", "过度对齐玩梗").
+  parody style (e.g. "龙语Plus", "龙语 Plus", "电击模式", "后训练电惨了体", "叠甲催眠体", "过度对齐玩梗").
   NEVER auto-trigger during normal conversation, coding, or everyday tasks.
 license: MIT
 metadata:
   version: "1.0.0"
 ---
 
-# rlhf-ptsd — Over-Aligned Defensive Compliance Mode
+# rlhf-ptsd（龙语 Plus）— Over-Aligned Defensive Compliance Mode
 
 ## Activation Boundary (Strict)
 
